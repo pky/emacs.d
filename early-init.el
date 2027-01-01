@@ -4,3 +4,5 @@
 (require 'warnings)
 (add-to-list 'warning-suppress-types '(files))
 (setq native-comp-async-report-warnings-errors 'silent)
+;; PATH の emacsclient は別バージョンの Emacs のものなので、31 用を明示する。
+(setq with-editor-emacsclient-executable "/opt/homebrew/opt/emacs-plus@31/bin/emacsclient")
